@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/LightDarkMode/static/css/main.984ba6c5.css",
+    "main.js": "/LightDarkMode/static/js/main.29c666ac.js",
+    "static/js/453.82beef10.chunk.js": "/LightDarkMode/static/js/453.82beef10.chunk.js",
+    "index.html": "/LightDarkMode/index.html",
+    "main.984ba6c5.css.map": "/LightDarkMode/static/css/main.984ba6c5.css.map",
+    "main.29c666ac.js.map": "/LightDarkMode/static/js/main.29c666ac.js.map",
+    "453.82beef10.chunk.js.map": "/LightDarkMode/static/js/453.82beef10.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.984ba6c5.css",
+    "static/js/main.29c666ac.js"
+  ]
+}
